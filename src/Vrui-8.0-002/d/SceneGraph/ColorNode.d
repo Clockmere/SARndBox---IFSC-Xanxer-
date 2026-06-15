@@ -1,0 +1,34 @@
+$(OBJDIR)/SceneGraph/ColorNode.o $(OBJDIR)/pic/SceneGraph/ColorNode.o: SceneGraph/ColorNode.cpp \
+ /home/ifsc/src/Vrui-8.0-002/SceneGraph/ColorNode.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/Autopointer.h \
+ /home/ifsc/src/Vrui-8.0-002/SceneGraph/FieldTypes.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLColor.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLScalarLimits.h \
+ /home/ifsc/src/Vrui-8.0-002/Math/Math.h \
+ /home/ifsc/src/Vrui-8.0-002/SceneGraph/Geometry.h \
+ /home/ifsc/src/Vrui-8.0-002/SceneGraph/Node.h \
+ /home/ifsc/src/Vrui-8.0-002/Threads/RefCounted.h \
+ /home/ifsc/src/Vrui-8.0-002/Threads/Atomic.h \
+ /home/ifsc/src/Vrui-8.0-002/Threads/Config.h \
+ /home/ifsc/src/Vrui-8.0-002/SceneGraph/ColorMapNode.h \
+ /home/ifsc/src/Vrui-8.0-002/SceneGraph/EventTypes.h \
+ /home/ifsc/src/Vrui-8.0-002/SceneGraph/EventOut.h \
+ /home/ifsc/src/Vrui-8.0-002/SceneGraph/EventIn.h \
+ /home/ifsc/src/Vrui-8.0-002/SceneGraph/Route.h \
+ /home/ifsc/src/Vrui-8.0-002/SceneGraph/VRMLFile.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/StringHashFunctions.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/HashTable.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/PoolAllocator.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/StandardHashFunction.h \
+ /home/ifsc/src/Vrui-8.0-002/IO/File.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/Endianness.h \
+ /home/ifsc/src/Vrui-8.0-002/IO/TokenSource.h \
+ /home/ifsc/src/Vrui-8.0-002/IO/Directory.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/FileTests.h \
+ /home/ifsc/src/Vrui-8.0-002/IO/SeekableFile.h \
+ /home/ifsc/src/Vrui-8.0-002/SceneGraph/GroupNode.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/ComponentArray.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Point.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Vector.h \
+ /home/ifsc/src/Vrui-8.0-002/SceneGraph/GraphNode.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/SizedTypes.h

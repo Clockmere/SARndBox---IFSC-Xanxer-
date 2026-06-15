@@ -1,0 +1,34 @@
+$(OBJDIR)/Vrui/ClipPlaneManager.o $(OBJDIR)/pic/Vrui/ClipPlaneManager.o: Vrui/ClipPlaneManager.cpp \
+ /home/ifsc/src/Vrui-8.0-002/Vrui/ClipPlaneManager.h \
+ /home/ifsc/src/Vrui-8.0-002/Vrui/Geometry.h \
+ /home/ifsc/src/Vrui-8.0-002/Vrui/ClipPlane.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Plane.h \
+ /home/ifsc/src/Vrui-8.0-002/Math/Math.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/ComponentArray.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Vector.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Point.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Matrix.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/HVector.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Ray.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/SolidHitResult.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/HitResult.h \
+ /home/ifsc/src/Vrui-8.0-002/Math/Constants.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLMatrixTemplates.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLVector.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLClipPlaneTracker.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLContextData.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/HashTable.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/PoolAllocator.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/StandardHashFunction.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/CallbackData.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/CallbackList.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/TLSHelper.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/Config.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLObject.h \
+ /home/ifsc/src/Vrui-8.0-002/Vrui/Vrui.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLColor.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLScalarLimits.h \
+ /home/ifsc/src/Vrui-8.0-002/Vrui/DisplayState.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/OrthogonalTransformation.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Rotation.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/ProjectiveTransformation.h

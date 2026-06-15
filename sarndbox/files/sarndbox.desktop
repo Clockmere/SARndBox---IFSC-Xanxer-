@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Exec=/usr/local/bin/sarndbox -uhm -fpv %F
+Name=SARNdbox 2.8
+Icon=/usr/local/sarndbox/sarndbox.png
+Terminal=true
+Categories=Graphics;

@@ -1,0 +1,31 @@
+$(OBJDIR)/GL/GLFrustum.o $(OBJDIR)/pic/GL/GLFrustum.o: GL/GLFrustum.cpp \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLFrustum.icpp \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLFrustum.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Point.h \
+ /home/ifsc/src/Vrui-8.0-002/Math/Math.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/ComponentArray.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Vector.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/HVector.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Plane.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Matrix.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Ray.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/SolidHitResult.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/HitResult.h \
+ /home/ifsc/src/Vrui-8.0-002/Math/Constants.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Box.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/OrthogonalTransformation.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Rotation.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/ProjectiveTransformation.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLGeometryWrappers.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLVector.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLTexCoordTemplates.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLNormalTemplates.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLVertexTemplates.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLVertexArrayTemplates.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLColor.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLScalarLimits.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLLightTemplates.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLLightEnums.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLMatrixTemplates.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLTransformationWrappers.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLMatrixEnums.h

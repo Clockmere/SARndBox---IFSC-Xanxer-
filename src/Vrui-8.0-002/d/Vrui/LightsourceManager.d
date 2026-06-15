@@ -1,0 +1,31 @@
+$(OBJDIR)/Vrui/LightsourceManager.o $(OBJDIR)/pic/Vrui/LightsourceManager.o: Vrui/LightsourceManager.cpp \
+ /home/ifsc/src/Vrui-8.0-002/Vrui/LightsourceManager.h \
+ /home/ifsc/src/Vrui-8.0-002/Vrui/Geometry.h \
+ /home/ifsc/src/Vrui-8.0-002/Vrui/Lightsource.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLLight.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLColor.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLScalarLimits.h \
+ /home/ifsc/src/Vrui-8.0-002/Math/Math.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLVector.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLMatrixTemplates.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLLightTemplates.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLLightEnums.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLLightTracker.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLContextData.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/HashTable.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/PoolAllocator.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/StandardHashFunction.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/CallbackData.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/CallbackList.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/TLSHelper.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/Config.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLObject.h \
+ /home/ifsc/src/Vrui-8.0-002/Vrui/DisplayState.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Point.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/ComponentArray.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Vector.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/OrthogonalTransformation.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/HVector.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Rotation.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/ProjectiveTransformation.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Matrix.h

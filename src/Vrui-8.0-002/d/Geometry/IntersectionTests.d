@@ -1,0 +1,14 @@
+$(OBJDIR)/Geometry/IntersectionTests.o $(OBJDIR)/pic/Geometry/IntersectionTests.o: \
+ Geometry/IntersectionTests.cpp \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/IntersectionTests.icpp \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/IntersectionTests.h \
+ /home/ifsc/src/Vrui-8.0-002/Math/Math.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Point.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/ComponentArray.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Vector.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Box.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Ray.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/SolidHitResult.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/HitResult.h \
+ /home/ifsc/src/Vrui-8.0-002/Math/Constants.h \
+ /usr/include/x86_64-linux-gnu/bits/uio_lim.h

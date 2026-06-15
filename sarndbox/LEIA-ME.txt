@@ -1,0 +1,49 @@
+================================================================================
+ @@@@@          @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                            
+ @@@@@          @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@                            
+ @@@@@          @@@@@      @@@@@ ,,,,,,,,,,,,,,,,,,,                            
+ @@@@@          @@@@@      @@@@@ ,,,,,,,,,,,,,,,,,,,                            
+ @@@@@          @@@@@      @@@@@ ,,,,, @@@@@@@@@@@@@  @@@@@@@@@@   @@@@@@@@@@@  
+ @@@@@          @@@@@      @@@@@ ,,,,, @@@@@@@@@@@@@  @@@     @@@  @@@      @@@ 
+ @@@@@          @@@@@      @@@@@ ,,,,, @@@@@          @@@     @@@  @@@@@@@@@@@  
+ @@@@@          @@@@@      @@@@@ ,,,,, @@@@@          @@@@@@@@@    @@@   @@@@   
+  @@@@@@@@@@@@@@@@@@       @@@@@ ,,,,, @@@@@          @@@          @@@     @@@  
+     @@@@@@@@@@@@@         @@@@@ ,,,,, @@@@@          @@@          @@@      @@@ 
+
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ CAMPUS CAMPO MOURÃO @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
+========================== PROJETO SARNDBOX UTFPR-CM ===========================
+PROFESSORES: Maristela Mezzomo e André Kawamoto
+INSTALADOR POR: Caio Miglioli
+
+SARNDBOX, VRUI e KINECT POR: Oliver Kreylos (UCDavis)
+
+SISTEMAS OPERACIONAIS SUPORTADOS:
+ - Linux Mint Vera (21.1)
+ - Linux Ubuntu Jammy Jellyfish (22.04)
+================================================================================
+
+
+
+
+
+INSTALANDO O SARNDBOX
+================================================================================
+1 - Certifique-se que a versão do seu sistema operacional seja alguma das suportadas.
+
+2 - Certifique que seu usuário possui permissão de administrador no computador em questão.
+
+3 - Abra um terminal de linha de comando na pasta onde os arquivos do instalador estão.
+* Protip: Você pode encontrar a pasta no gerenciador de arquivos, clicar com o botão direito do mouse e selecionar a opção "abrir no terminal". Isto abrirá um terminal já na pasta desejada.
+
+4 - Digite no terminal o comando "sudo chmod +x install.sh" para dar permissão de execução ao script instalador.
+
+5 - Digite no terminal o comando "./install.sh" para executar o script.
+
+6 - Digite sua senha sempre que o programa pedir.
+
+7 - Configure seu dispositivo seguindo o tutorial disponível em: https://youtu.be/DhCewt3MclU
+
+ou, caso seja possível:
+No gerenciador de arquivos encontre os arquivos de instalação, clique duas vezes sobre o arquivo "install.sh" e selecione a opção "Executar em Terminal".
+Obs: Ao executar o script sem ser em um terminal, não será possível digitar a senha e a instalação não acontecerá.

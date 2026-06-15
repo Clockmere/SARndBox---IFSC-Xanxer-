@@ -1,0 +1,33 @@
+$(OBJDIR)/GL/GLLineIlluminator.o $(OBJDIR)/pic/GL/GLLineIlluminator.o: GL/GLLineIlluminator.cpp \
+ /home/ifsc/src/Vrui-8.0-002/Math/Math.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/HVector.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/ComponentArray.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/ComponentArray.icpp \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Vector.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Vector.icpp \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Point.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Point.icpp \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/HVector.icpp \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Matrix.h \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/Matrix.icpp \
+ /home/ifsc/src/Vrui-8.0-002/Geometry/MatrixHelperFunctions.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/Utility.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLColorOperations.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLColor.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLScalarLimits.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLGetTemplates.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLGetLightTemplates.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLVector.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLLightEnums.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLContextData.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/HashTable.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/PoolAllocator.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/StandardHashFunction.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/CallbackData.h \
+ /home/ifsc/src/Vrui-8.0-002/Misc/CallbackList.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/TLSHelper.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/Config.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLObject.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLLineIlluminator.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLMaterial.h \
+ /home/ifsc/src/Vrui-8.0-002/GL/GLMaterialEnums.h
